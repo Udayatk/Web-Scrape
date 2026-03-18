@@ -1,0 +1,5 @@
+# requirements.txt for Antigravity Web Scraper
+streamlit
+playwright
+pymongo
+nest_asyncio
